@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# FastF1 cache
+~/.fastf1_cache/
+.fastf1_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+*.png
+*.html
+dist/
+build/
+*.egg-info/
